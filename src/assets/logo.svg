@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ogxGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="innerGlow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.8" />
+    </linearGradient>
+  </defs>
+  <polygon points="32,4 58,19 58,45 32,60 6,45 6,19" fill="#0D1321" stroke="url(#ogxGrad)" stroke-width="2.5" />
+  <path d="M32 4 L32 26 M6 45 L24 35 M58 45 L40 35" stroke="url(#ogxGrad)" stroke-width="1.5" stroke-linecap="round" opacity="0.7" />
+  <polygon points="32,20 44,27 44,41 32,48 20,41 20,27" fill="url(#innerGlow)" stroke="#06B6D4" stroke-width="1.8" />
+  <circle cx="32" cy="34" r="4" fill="#06B6D4" />
+  <circle cx="32" cy="12" r="2.5" fill="#06B6D4" />
+  <circle cx="16" cy="40" r="2.5" fill="#8B5CF6" />
+  <circle cx="48" cy="40" r="2.5" fill="#3B82F6" />
+</svg>
